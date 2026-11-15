@@ -1357,7 +1357,7 @@ if page == "Overview":
       const video = document.createElement("video");
 
       video.src =
-        "/app/static/fires_frp_VIIRS_eq_nl_2048p30.mp4";
+        "https://raw.githubusercontent.com/vishwa27024-ux/FIRESYNC/main/static/fires_frp_VIIRS_eq_nl_2048p30.mp4";
 
       video.crossOrigin = "anonymous";
       video.loop = true;
